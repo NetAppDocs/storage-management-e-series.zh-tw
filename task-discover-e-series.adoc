@@ -22,7 +22,7 @@ summary: NetApp Console可以發現您本機環境中的 E 系列系統。將 E 
 .開始之前
 您需要以下內容：
 
-* 安裝在雲端供應商或您的場所的NetApp Console代理，透過網路連接 E 系列系統。您必須具有組織管理員角色才能安裝控制台代理程式。如果您不知道您的組織是否有控制台代理，或者是否需要建立一個，請聯絡您的控制台管理員。 https://review.docs.netapp.com/us-en/bluexp-setup-admin/task-user-settings.html#contact-your-organization-administrator["聯絡您的組織管理員。"^]
+* 在雲端供應商或內部部署環境中安裝的 NetApp Console 代理程式，並與 E 系列系統建立網路連線。您必須擁有組織管理員角色才能安裝 Console 代理程式。如果您不確定您的組織是否已有 Console 代理程式，或是否需要建立一個，請聯絡您的 Console 管理員。 https://docs.netapp.com/us-en/bluexp-setup-admin/task-user-settings.html#contact-admin["聯絡您的組織管理員。"^]
 * 儲存系統控制器的網域名稱或IP位址。
 * E 系列系統的管理員憑證。
 
